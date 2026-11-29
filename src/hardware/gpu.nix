@@ -11,7 +11,7 @@
   services.xserver.videoDrivers = [ "nvidia" ];
   hardware.nvidia.open = true;
 
-  programs.nix-ld.package = [
+  programs.nix-ld.libraries = [
     config.hardware.nvidia.package
   ];
 }
